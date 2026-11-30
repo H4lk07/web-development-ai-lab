@@ -13,6 +13,21 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
+      <head>
+        <link href="https://webdevrecord.531800.xyz/" hrefLang="x-default" rel="alternate" />
+        <link href="https://de.webdevrecord.531800.xyz/" hrefLang="de" rel="alternate" />
+        <script
+          src="https://script-cdn.multilingual-live.com/media-seo/seo-scripts/white_label/page_translation_whitelabel.js"
+          {...{
+            'translation-live-api-key': '67a289ad-a1cd-4fcf-a70f-60fdf708355c',
+            mode: 'auto',
+            'data-pos-x': '50',
+            'data-pos-y': '50',
+          }}
+          crossOrigin="anonymous"
+          defer
+        />
+      </head>
       <body className="flex flex-col min-h-screen antialiased bg-[#f7f6f2] text-zinc-900 selection:bg-blue-600 selection:text-white">
         <header className="sticky top-0 z-50 bg-[#f7f6f2]/90 backdrop-blur-md border-b border-[#e5e4de]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
